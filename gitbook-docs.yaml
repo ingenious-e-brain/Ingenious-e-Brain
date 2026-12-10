@@ -1,0 +1,18 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Ingenious e-Brain Docs
+  structure:
+    - type: space
+      key: space-1
+      title: Untitled
+      path: untitled
+      default: true
+      content:
+        directory: ./untitled
+    - type: space
+      key: space-2
+      title: "Health Technology Assessment: Turning Healthcare Innovation into Informed Action"
+      path: health-technology-assessment-turning-healthcare-i
+      draft: true
+      content:
+        directory: ./health-technology-assessment-turning-healthcare-i
