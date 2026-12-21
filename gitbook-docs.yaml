@@ -3,16 +3,10 @@ site:
   title: Ingenious e-Brain Docs
   structure:
     - type: space
-      key: space-1
-      title: Untitled
-      path: untitled
-      default: true
-      content:
-        directory: ./untitled
-    - type: space
       key: space-2
       title: Top 7 Standard Essential Patent Analysis Firms in India
       path: top-7-standard-essential-patent-analysis-firms-in-india
+      default: true
       draft: true
       content:
         directory: ./health-technology-assessment-turning-healthcare-i
